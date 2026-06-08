@@ -1,0 +1,47 @@
+# ===== Credentials & auth (NEVER commit) =====
+**/auth.json
+**/.git-credentials
+**/credentials*
+**/*token*
+**/*secret*
+**/.env
+**/.env.*
+
+# ===== Session / history / cache / runtime state =====
+**/sessions/
+**/history*
+**/*.sqlite
+**/*.sqlite-shm
+**/*.sqlite-wal
+**/cache/
+**/caches/
+**/tmp/
+**/logs/
+**/*.log
+**/shell-snapshots/
+**/shell_snapshots/
+**/paste-cache/
+**/file-history/
+**/backups/
+**/downloads/
+**/projects/
+**/daemon*
+**/state_*
+**/models_cache.json
+**/mcp-needs-auth-cache.json
+**/installation_id
+**/version.json
+**/jobs/
+**/session-env/
+**/memories*
+**/goals_*
+
+# ===== Build artifacts =====
+node_modules/
+package-lock.json
+**/bin/
+plugins/
+
+# ===== OS junk =====
+.DS_Store
+Thumbs.db

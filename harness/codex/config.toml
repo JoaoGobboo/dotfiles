@@ -1,0 +1,53 @@
+approvals_reviewer = "user"
+model = "gpt-5.5"
+model_reasoning_effort = "xhigh"
+
+[mcp_servers.chrome-devtools]
+args = [
+    "-y",
+    "chrome-devtools-mcp@latest",
+    "--browserUrl",
+    "http://127.0.0.1:9222",
+]
+command = "npx"
+
+[mcp_servers.firecrawl-mcp]
+args = [
+    "-y",
+    "firecrawl-mcp",
+]
+command = "npx"
+
+[mcp_servers.firecrawl-mcp.env]
+FIRECRAWL_API_KEY = "${FIRECRAWL_API_KEY}"
+
+[mcp_servers.n8n]
+url = "https://positivo-educ.app.n8n.cloud/mcp-server/http"
+
+[mcp_servers.postman]
+command = "/home/joao/.claude/postman-mcp-wrapper.sh"
+
+[mcp_servers.railway]
+args = ["mcp"]
+command = "railway"
+
+[notice]
+hide_full_access_warning = true
+
+[plugins."figma@openai-curated"]
+enabled = true
+
+[plugins."github@openai-curated"]
+enabled = true
+
+[projects."/home/joao"]
+trust_level = "trusted"
+
+[projects."/home/joao/projects/GenTerm"]
+trust_level = "trusted"
+
+[projects."/home/joao/projects/GenTerm-New"]
+trust_level = "trusted"
+
+[tui.model_availability_nux]
+"gpt-5.5" = 4

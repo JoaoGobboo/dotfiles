@@ -1,0 +1,48 @@
+{
+  "mcpServers": {
+    "shadcn": {
+      "command": "npx",
+      "args": [
+        "shadcn@latest",
+        "mcp"
+      ]
+    },
+    "n8n-local": {
+      "type": "http",
+      "url": "https://n8n-infra.positivo.local:4443/mcp-server/http",
+      "headers": {
+        "Authorization": "Bearer ${N8N_MCP_TOKEN}"
+      }
+    },
+    "n8n-cloud": {
+      "type": "http",
+      "url": "https://positivo-educ.app.n8n.cloud/mcp-server/http",
+      "headers": {
+        "Authorization": "Bearer ${N8N_MCP_TOKEN}"
+      }
+    },
+    "firecrawl-mcp": {
+      "command": "npx",
+      "args": ["-y", "firecrawl-mcp"],
+      "env": {
+        "FIRECRAWL_API_KEY": "${FIRECRAWL_API_KEY}"
+      }
+    },
+    "chrome-devtools": {
+      "command": "npx",
+      "args": ["-y", "chrome-devtools-mcp@latest", "--browserUrl", "http://localhost:9222"],
+      "env": {
+        "DISPLAY": ":0"
+      }
+    },
+    "playwright": {
+      "command": "/mnt/c/Program Files/nodejs/node.exe",
+      "args": ["C:\\Program Files\\nodejs\\node_modules\\npm\\bin\\npx-cli.js", "-y", "@playwright/mcp@latest", "--cdp-endpoint", "http://127.0.0.1:9222"],
+      "cwd": "/mnt/c"
+    },
+    "postman": {
+      "command": "/bin/bash",
+      "args": ["/home/joao/.claude/postman-mcp-wrapper.sh"]
+    }
+  }
+}
